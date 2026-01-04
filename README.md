@@ -18,6 +18,8 @@ The goal was to **clean the data and turn it into clear insights** that could he
 * Removed blank and inconsistent values
 * Standardized column formats
 * Ensured the dataset was clean, structured, and ready for analysis
+  <img width="1925" height="1042" alt="cleaned_data png" src="https://github.com/user-attachments/assets/0822a271-7b4b-46a8-98c9-63cdfba4320d" />
+
 
 ### 2. Data Preparation
 
@@ -32,12 +34,16 @@ The goal was to **clean the data and turn it into clear insights** that could he
   * Education level
   * Commute distance
 * Compared average income across different customer segments
+  
+<img width="882" height="1042" alt="pivot_analysis png" src="https://github.com/user-attachments/assets/0d29836b-43f5-4edd-941f-a591485a5a48" />
 
 ### 4. Dashboard Creation
 
 * Designed a **simple Excel dashboard** using charts and summary tables
 * Highlighted key patterns and customer segments visually
 * Made insights easy to understand for non-technical users
+  <img width="1214" height="1038" alt="dashboard png" src="https://github.com/user-attachments/assets/b48e95a9-c899-41f8-ba90-e63695dffa74" />
+
 
 ---
 
